@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "cipher": "AES",
+  "mode": "GCM",
+  "key_size": 256,
+  "key": "6Qhxws6jWIAjCBZTYC8fu55TRwp/PkLQzRwoMR+nDQQ=",
+  "iv": "mZckqURxzIxjiaNM",
+  "tag": null,
+  "original_metadata": {
+    "format": "PNG",
+    "mode": "RGBA",
+    "size": [
+      955,
+      248
+    ],
+    "original_path": "myImage.png",
+    "original_suffix": ".png",
+    "save_format": "PNG"
+  },
+  "warning": "KEEP THIS FILE SECURE - anyone with access can decrypt your image!"
+}
